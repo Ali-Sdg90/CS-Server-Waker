@@ -1,0 +1,27 @@
+{
+  "name": "cs-server-waker",
+  "version": "1.0.0",
+  "bin": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:exe": "pkg . --targets node18-win-x64 --output dist/CS-Server-Waker.exe"
+  },
+    "pkg": {
+  "assets": [
+    ".env",
+    "node-notifier/vendor/**"
+  ],
+  "windowsHideConsole": true
+  },
+  "author": "Ali Sadeghi",
+  "license": "ISC",
+  "description": "A lightweight Node.js app for @CS_Internship program that listens for cron failure alerts via email and automatically opens predefined server URLs in Chrome.",
+  "dependencies": {
+    "cross-env": "^10.0.0",
+    "dotenv": "^17.2.2",
+    "imap": "^0.8.17",
+    "node-notifier": "^10.0.1",
+    "open": "^10.2.0",
+    "winston": "^3.17.0"
+  }
+}
